@@ -1,0 +1,2504 @@
+{
+  "vocabulary": [
+    {
+      "vietnamese": "tôi",
+      "english": "I / me",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "mình",
+      "english": "I / me (informal)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "ta",
+      "english": "I / me (literary)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "tớ",
+      "english": "I / me (friendly)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "tao",
+      "english": "I / me (very informal)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "bạn",
+      "english": "you (singular, neutral)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "cậu",
+      "english": "you (informal, friend)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "anh",
+      "english": "you / he (male, slightly older)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "chị",
+      "english": "you / she (female, slightly older)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "em",
+      "english": "you / he / she (younger)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "ông",
+      "english": "you / he (older man)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "bà",
+      "english": "you / she (older woman)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "cô",
+      "english": "you / she (miss; also aunt/teacher)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "chú",
+      "english": "you / he (uncle; younger than parents)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "bác",
+      "english": "you / he / she (uncle/aunt; older than parents)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "con",
+      "english": "I / me (used by child to older)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "cháu",
+      "english": "I / me (young person to older)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "chúng tôi",
+      "english": "we / us (exclusive)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "chúng ta",
+      "english": "we / us (inclusive)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "chúng mình",
+      "english": "we / us (friendly)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "bọn mình",
+      "english": "we / us (colloquial)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "họ",
+      "english": "they / them",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "bọn họ",
+      "english": "they / them (colloquial)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "nó",
+      "english": "it / he / she (casual)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "ăn",
+      "english": "eat",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "uống",
+      "english": "drink",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đi",
+      "english": "go",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đến",
+      "english": "come",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "về",
+      "english": "return / go home",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "ngủ",
+      "english": "sleep",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thức dậy",
+      "english": "wake up",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nói",
+      "english": "speak / say",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "kể",
+      "english": "tell",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "hỏi",
+      "english": "ask",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "trả lời",
+      "english": "answer",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nghe",
+      "english": "listen / hear",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "xem",
+      "english": "watch / see",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nhìn",
+      "english": "look at",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "ngắm",
+      "english": "gaze / admire",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "làm",
+      "english": "do / make",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "làm việc",
+      "english": "work",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "học",
+      "english": "study / learn",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "dạy",
+      "english": "teach",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "viết",
+      "english": "write",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đọc",
+      "english": "read",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "vẽ",
+      "english": "draw",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tính",
+      "english": "calculate",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mua",
+      "english": "buy",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "bán",
+      "english": "sell",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "trả",
+      "english": "pay",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mượn",
+      "english": "borrow",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "cho mượn",
+      "english": "lend",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đổi",
+      "english": "exchange / change",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mang",
+      "english": "bring / carry",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đưa",
+      "english": "give / deliver",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nhận",
+      "english": "receive",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "giữ",
+      "english": "keep",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "bỏ",
+      "english": "drop / quit / put",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "chọn",
+      "english": "choose",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thử",
+      "english": "try (attempt / try on)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "sử dụng",
+      "english": "use",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tìm",
+      "english": "search / look for",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thấy",
+      "english": "find / see",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mất",
+      "english": "lose",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "bắt đầu",
+      "english": "start / begin",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "kết thúc",
+      "english": "finish / end",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tiếp tục",
+      "english": "continue",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "dừng",
+      "english": "stop",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nghỉ",
+      "english": "rest / take a break",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nghĩ",
+      "english": "think",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tin",
+      "english": "believe",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "hy vọng",
+      "english": "hope",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "ước",
+      "english": "wish",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "cảm thấy",
+      "english": "feel",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thích",
+      "english": "like",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "yêu",
+      "english": "love",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "ghét",
+      "english": "hate",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "sợ",
+      "english": "fear / be afraid",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "lo lắng",
+      "english": "be anxious",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "cười",
+      "english": "laugh",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mỉm cười",
+      "english": "smile",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "khóc",
+      "english": "cry",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "la",
+      "english": "shout",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "gọi",
+      "english": "call (phone)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nhắn",
+      "english": "text / message",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "chụp",
+      "english": "take (photo)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "quay",
+      "english": "record (video)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mở",
+      "english": "open",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đóng",
+      "english": "close",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "khóa",
+      "english": "lock",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mở khóa",
+      "english": "unlock",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "bật",
+      "english": "turn on",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tắt",
+      "english": "turn off",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đi bộ",
+      "english": "walk",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "chạy",
+      "english": "run",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nhảy",
+      "english": "jump / dance",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "bơi",
+      "english": "swim",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "leo",
+      "english": "climb",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "lái",
+      "english": "drive",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "bay",
+      "english": "fly",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đi xe đạp",
+      "english": "ride a bicycle",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đỗ",
+      "english": "park (a vehicle)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "nấu",
+      "english": "cook",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "rửa",
+      "english": "wash (dishes)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "giặt",
+      "english": "wash (clothes)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "ủi",
+      "english": "iron",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "dọn",
+      "english": "tidy / clean",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "quét",
+      "english": "sweep",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "lau",
+      "english": "wipe / mop",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đặt",
+      "english": "put / place / book (reserve)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đặt hàng",
+      "english": "order (goods)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "giao",
+      "english": "deliver",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đóng gói",
+      "english": "pack",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mở gói",
+      "english": "unpack",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tham gia",
+      "english": "join / participate",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "gặp",
+      "english": "meet",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "gặp gỡ",
+      "english": "meet (formal)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thăm",
+      "english": "visit",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "mời",
+      "english": "invite",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "giới thiệu",
+      "english": "introduce",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "giải thích",
+      "english": "explain",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thảo luận",
+      "english": "discuss",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tranh luận",
+      "english": "debate",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thuyết trình",
+      "english": "present",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đề nghị",
+      "english": "suggest / propose",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đồng ý",
+      "english": "agree",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ chối",
+      "english": "decline",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "chấp nhận",
+      "english": "accept",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ bỏ",
+      "english": "give up",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "cố gắng",
+      "english": "try / strive",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thành công",
+      "english": "succeed",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "thất bại",
+      "english": "fail",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tiết kiệm",
+      "english": "save (money)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tiêu",
+      "english": "spend",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đầu tư",
+      "english": "invest",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "vay",
+      "english": "borrow (money)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "trả nợ",
+      "english": "repay",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đăng ký",
+      "english": "register / sign up",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đăng nhập",
+      "english": "log in",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "đăng xuất",
+      "english": "log out",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tải xuống",
+      "english": "download",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "tải lên",
+      "english": "upload",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "lưu",
+      "english": "save (file / data)",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "sửa",
+      "english": "fix / edit / repair",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "màu đỏ",
+      "english": "red",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu xanh dương",
+      "english": "blue",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu xanh lá",
+      "english": "green",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu vàng",
+      "english": "yellow",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu cam",
+      "english": "orange",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu hồng",
+      "english": "pink",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu tím",
+      "english": "purple",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu nâu",
+      "english": "brown",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu đen",
+      "english": "black",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu trắng",
+      "english": "white",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu xám",
+      "english": "gray",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu bạc",
+      "english": "silver",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu vàng kim",
+      "english": "gold",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu be",
+      "english": "beige",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu xanh lam",
+      "english": "navy blue",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu xanh ngọc",
+      "english": "turquoise",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu xanh lá nhạt",
+      "english": "light green",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu đỏ tía",
+      "english": "maroon",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu xám tro",
+      "english": "ash gray",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu kem",
+      "english": "cream",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu da",
+      "english": "skin color / beige",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu rêu",
+      "english": "moss green",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu cà phê",
+      "english": "coffee brown",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu than",
+      "english": "charcoal",
+      "category": "color"
+    },
+    {
+      "vietnamese": "màu ngọc bích",
+      "english": "jade green",
+      "category": "color"
+    },
+    {
+      "vietnamese": "chó",
+      "english": "dog",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "mèo",
+      "english": "cat",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "chim",
+      "english": "bird",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá",
+      "english": "fish",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "ngựa",
+      "english": "horse",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "bò",
+      "english": "cow",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "lợn",
+      "english": "pig",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "gà",
+      "english": "chicken",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "vịt",
+      "english": "duck",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "ngỗng",
+      "english": "goose",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cừu",
+      "english": "sheep",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "dê",
+      "english": "goat",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "voi",
+      "english": "elephant",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "hổ",
+      "english": "tiger",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "sư tử",
+      "english": "lion",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "gấu",
+      "english": "bear",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "khỉ",
+      "english": "monkey",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "rắn",
+      "english": "snake",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "rùa",
+      "english": "turtle",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "ếch",
+      "english": "frog",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "chuột",
+      "english": "mouse / rat",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "nai",
+      "english": "deer",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "hươu cao cổ",
+      "english": "giraffe",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "ngựa vằn",
+      "english": "zebra",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá sấu",
+      "english": "crocodile",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "hà mã",
+      "english": "hippopotamus",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "tê giác",
+      "english": "rhinoceros",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá mập",
+      "english": "shark",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá heo",
+      "english": "dolphin",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá voi",
+      "english": "whale",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "sứa",
+      "english": "jellyfish",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "bạch tuộc",
+      "english": "octopus",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "mực",
+      "english": "squid",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cua",
+      "english": "crab",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "tôm",
+      "english": "shrimp",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "sao biển",
+      "english": "starfish",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "hải cẩu",
+      "english": "seal",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "chim cánh cụt",
+      "english": "penguin",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "chim cú",
+      "english": "owl",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "đại bàng",
+      "english": "eagle",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "chim bồ câu",
+      "english": "pigeon / dove",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "chim sẻ",
+      "english": "sparrow",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "chim công",
+      "english": "peafowl / peacock",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "hồng hạc",
+      "english": "flamingo",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "ong",
+      "english": "bee",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "kiến",
+      "english": "ant",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "bướm",
+      "english": "butterfly",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "ruồi",
+      "english": "fly",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "muỗi",
+      "english": "mosquito",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "bọ cánh cứng",
+      "english": "beetle",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "nhện",
+      "english": "spider",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "bọ ngựa",
+      "english": "mantis",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "rết",
+      "english": "centipede",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "bọ ve",
+      "english": "tick",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "giun",
+      "english": "worm",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "ốc sên",
+      "english": "snail",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "thằn lằn",
+      "english": "lizard",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "tắc kè",
+      "english": "gecko",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá ngựa",
+      "english": "seahorse",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá cơm",
+      "english": "anchovy",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá chép",
+      "english": "carp",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá trê",
+      "english": "catfish",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá hồi",
+      "english": "salmon",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cá ngừ",
+      "english": "tuna",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "gấu trúc",
+      "english": "panda",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cầy mangut",
+      "english": "meerkat",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cáo",
+      "english": "fox",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "sói",
+      "english": "wolf",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "thỏ",
+      "english": "rabbit",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "chuột đồng",
+      "english": "hamster / field mouse",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "dơi",
+      "english": "bat",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "lạc đà",
+      "english": "camel",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "kangaroo",
+      "english": "kangaroo",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "gấu túi",
+      "english": "koala",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "hải ly",
+      "english": "beaver",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "rồng komodo",
+      "english": "komodo dragon",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "cầy hương",
+      "english": "civet",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "hổ mang",
+      "english": "cobra",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "trâu",
+      "english": "water buffalo",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "bò rừng",
+      "english": "bison",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "nhà",
+      "english": "house / home",
+      "category": "place"
+    },
+    {
+      "vietnamese": "căn hộ",
+      "english": "apartment",
+      "category": "place"
+    },
+    {
+      "vietnamese": "phòng",
+      "english": "room",
+      "category": "place"
+    },
+    {
+      "vietnamese": "nhà bếp",
+      "english": "kitchen",
+      "category": "place"
+    },
+    {
+      "vietnamese": "phòng khách",
+      "english": "living room",
+      "category": "place"
+    },
+    {
+      "vietnamese": "phòng ngủ",
+      "english": "bedroom",
+      "category": "place"
+    },
+    {
+      "vietnamese": "phòng tắm",
+      "english": "bathroom",
+      "category": "place"
+    },
+    {
+      "vietnamese": "nhà vệ sinh",
+      "english": "toilet / restroom",
+      "category": "place"
+    },
+    {
+      "vietnamese": "vườn",
+      "english": "garden",
+      "category": "place"
+    },
+    {
+      "vietnamese": "sân",
+      "english": "yard / courtyard",
+      "category": "place"
+    },
+    {
+      "vietnamese": "trường học",
+      "english": "school",
+      "category": "place"
+    },
+    {
+      "vietnamese": "lớp học",
+      "english": "classroom",
+      "category": "place"
+    },
+    {
+      "vietnamese": "thư viện",
+      "english": "library",
+      "category": "place"
+    },
+    {
+      "vietnamese": "nhà ăn",
+      "english": "canteen / dining hall",
+      "category": "place"
+    },
+    {
+      "vietnamese": "sân chơi",
+      "english": "playground",
+      "category": "place"
+    },
+    {
+      "vietnamese": "trường đại học",
+      "english": "university",
+      "category": "place"
+    },
+    {
+      "vietnamese": "bệnh viện",
+      "english": "hospital",
+      "category": "place"
+    },
+    {
+      "vietnamese": "phòng khám",
+      "english": "clinic",
+      "category": "place"
+    },
+    {
+      "vietnamese": "nhà thuốc",
+      "english": "pharmacy",
+      "category": "place"
+    },
+    {
+      "vietnamese": "công viên",
+      "english": "park",
+      "category": "place"
+    },
+    {
+      "vietnamese": "sân vận động",
+      "english": "stadium",
+      "category": "place"
+    },
+    {
+      "vietnamese": "bể bơi",
+      "english": "swimming pool",
+      "category": "place"
+    },
+    {
+      "vietnamese": "sân bóng",
+      "english": "soccer field",
+      "category": "place"
+    },
+    {
+      "vietnamese": "nhà hàng",
+      "english": "restaurant",
+      "category": "place"
+    },
+    {
+      "vietnamese": "quán ăn",
+      "english": "eatery",
+      "category": "place"
+    },
+    {
+      "vietnamese": "quán cà phê",
+      "english": "coffee shop",
+      "category": "place"
+    },
+    {
+      "vietnamese": "quán bar",
+      "english": "bar / pub",
+      "category": "place"
+    },
+    {
+      "vietnamese": "cửa hàng",
+      "english": "shop / store",
+      "category": "place"
+    },
+    {
+      "vietnamese": "siêu thị",
+      "english": "supermarket",
+      "category": "place"
+    },
+    {
+      "vietnamese": "chợ",
+      "english": "market",
+      "category": "place"
+    },
+    {
+      "vietnamese": "trung tâm thương mại",
+      "english": "shopping mall",
+      "category": "place"
+    },
+    {
+      "vietnamese": "ngân hàng",
+      "english": "bank",
+      "category": "place"
+    },
+    {
+      "vietnamese": "bưu điện",
+      "english": "post office",
+      "category": "place"
+    },
+    {
+      "vietnamese": "cơ quan",
+      "english": "office (workplace)",
+      "category": "place"
+    },
+    {
+      "vietnamese": "công ty",
+      "english": "company",
+      "category": "place"
+    },
+    {
+      "vietnamese": "nhà máy",
+      "english": "factory",
+      "category": "place"
+    },
+    {
+      "vietnamese": "nông trại",
+      "english": "farm",
+      "category": "place"
+    },
+    {
+      "vietnamese": "cánh đồng",
+      "english": "field (farmland)",
+      "category": "place"
+    },
+    {
+      "vietnamese": "rừng",
+      "english": "forest",
+      "category": "place"
+    },
+    {
+      "vietnamese": "núi",
+      "english": "mountain",
+      "category": "place"
+    },
+    {
+      "vietnamese": "biển",
+      "english": "sea / ocean",
+      "category": "place"
+    },
+    {
+      "vietnamese": "bãi biển",
+      "english": "beach",
+      "category": "place"
+    },
+    {
+      "vietnamese": "sông",
+      "english": "river",
+      "category": "place"
+    },
+    {
+      "vietnamese": "hồ",
+      "english": "lake",
+      "category": "place"
+    },
+    {
+      "vietnamese": "thác nước",
+      "english": "waterfall",
+      "category": "place"
+    },
+    {
+      "vietnamese": "hang động",
+      "english": "cave",
+      "category": "place"
+    },
+    {
+      "vietnamese": "sa mạc",
+      "english": "desert",
+      "category": "place"
+    },
+    {
+      "vietnamese": "đảo",
+      "english": "island",
+      "category": "place"
+    },
+    {
+      "vietnamese": "thành phố",
+      "english": "city",
+      "category": "place"
+    },
+    {
+      "vietnamese": "thị trấn",
+      "english": "town",
+      "category": "place"
+    },
+    {
+      "vietnamese": "làng",
+      "english": "village",
+      "category": "place"
+    },
+    {
+      "vietnamese": "đường phố",
+      "english": "street",
+      "category": "place"
+    },
+    {
+      "vietnamese": "ngõ",
+      "english": "alley",
+      "category": "place"
+    },
+    {
+      "vietnamese": "cầu",
+      "english": "bridge",
+      "category": "place"
+    },
+    {
+      "vietnamese": "bến xe",
+      "english": "bus station",
+      "category": "place"
+    },
+    {
+      "vietnamese": "ga tàu",
+      "english": "train station",
+      "category": "place"
+    },
+    {
+      "vietnamese": "sân bay",
+      "english": "airport",
+      "category": "place"
+    },
+    {
+      "vietnamese": "khách sạn",
+      "english": "hotel",
+      "category": "place"
+    },
+    {
+      "vietnamese": "nhà trọ",
+      "english": "guesthouse / hostel",
+      "category": "place"
+    },
+    {
+      "vietnamese": "bảo tàng",
+      "english": "museum",
+      "category": "place"
+    },
+    {
+      "vietnamese": "bàn",
+      "english": "table",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "ghế",
+      "english": "chair",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "giường",
+      "english": "bed",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "tủ",
+      "english": "cabinet / cupboard",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "cửa",
+      "english": "door",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "cửa sổ",
+      "english": "window",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "đèn",
+      "english": "lamp / light",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "quạt",
+      "english": "fan",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "máy lạnh",
+      "english": "air conditioner",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "tivi",
+      "english": "television",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "máy tính",
+      "english": "computer",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "điện thoại",
+      "english": "phone",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "chuột",
+      "english": "mouse (computer)",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "bàn phím",
+      "english": "keyboard",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "sách",
+      "english": "book",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "vở",
+      "english": "notebook",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "giấy",
+      "english": "paper",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "bút",
+      "english": "pen",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "bút chì",
+      "english": "pencil",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "tẩy",
+      "english": "eraser",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "thước",
+      "english": "ruler",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "cặp",
+      "english": "schoolbag",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "ba lô",
+      "english": "backpack",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "ví",
+      "english": "wallet",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "chìa khóa",
+      "english": "key",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "đồng hồ",
+      "english": "watch / clock",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "kính",
+      "english": "glasses",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "mũ",
+      "english": "hat / cap",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "áo",
+      "english": "shirt",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "quần",
+      "english": "pants / trousers",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "váy",
+      "english": "skirt / dress",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "giày",
+      "english": "shoes",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "dép",
+      "english": "slippers / sandals",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "túi",
+      "english": "bag / purse",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "khăn",
+      "english": "scarf / towel",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "gối",
+      "english": "pillow",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "chăn",
+      "english": "blanket",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "ga trải giường",
+      "english": "bed sheet",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "bát",
+      "english": "bowl",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "đĩa",
+      "english": "plate / dish",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "ly",
+      "english": "glass (drinking)",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "dao",
+      "english": "knife",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "nĩa",
+      "english": "fork",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "thìa",
+      "english": "spoon",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "chai",
+      "english": "bottle",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "lọ",
+      "english": "jar / vase",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "túi nhựa",
+      "english": "plastic bag",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "hộp",
+      "english": "box / container",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "xe đạp",
+      "english": "bicycle",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "xe máy",
+      "english": "motorbike",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "xe hơi",
+      "english": "car",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "tàu",
+      "english": "train / ship (context)",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "máy bay",
+      "english": "airplane",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "tàu ngầm",
+      "english": "submarine",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "xe buýt",
+      "english": "bus",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "xe tải",
+      "english": "truck",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "xe lửa",
+      "english": "train",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "tàu thuyền",
+      "english": "boat / ship",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "máy ảnh",
+      "english": "camera",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "loa",
+      "english": "speaker",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "tai nghe",
+      "english": "headphones",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "pin",
+      "english": "battery",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "sạc",
+      "english": "charger",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "đèn pin",
+      "english": "flashlight",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "vali",
+      "english": "suitcase",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "ghế sofa",
+      "english": "sofa",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "gương",
+      "english": "mirror",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "bàn chải",
+      "english": "toothbrush",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "kem đánh răng",
+      "english": "toothpaste",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "xà phòng",
+      "english": "soap",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "to",
+      "english": "big / large",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "nhỏ",
+      "english": "small / little",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "dài",
+      "english": "long",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "ngắn",
+      "english": "short (length)",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "cao",
+      "english": "tall / high",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "thấp",
+      "english": "short / low",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "mới",
+      "english": "new",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "cũ",
+      "english": "old (object)",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "già",
+      "english": "old (person)",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "trẻ",
+      "english": "young",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "nhanh",
+      "english": "fast / quick",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "chậm",
+      "english": "slow",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "nóng",
+      "english": "hot",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "lạnh",
+      "english": "cold",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "ấm",
+      "english": "warm",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "mát",
+      "english": "cool",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "đắt",
+      "english": "expensive",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "rẻ",
+      "english": "cheap",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "dễ",
+      "english": "easy",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "khó",
+      "english": "difficult / hard",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "tốt",
+      "english": "good",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "xấu",
+      "english": "bad / ugly",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "đẹp",
+      "english": "beautiful",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "xấu xí",
+      "english": "ugly",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "sạch",
+      "english": "clean",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "bẩn",
+      "english": "dirty",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "đầy",
+      "english": "full",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "trống",
+      "english": "empty",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "mạnh",
+      "english": "strong",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "yếu",
+      "english": "weak",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "giàu",
+      "english": "rich",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "nghèo",
+      "english": "poor",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "hạnh phúc",
+      "english": "happy",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "buồn",
+      "english": "sad",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "tức giận",
+      "english": "angry",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "lo lắng",
+      "english": "worried / anxious",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "sợ",
+      "english": "afraid / scared",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "bình tĩnh",
+      "english": "calm",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "tự tin",
+      "english": "confident",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "mệt",
+      "english": "tired",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "khỏe",
+      "english": "healthy / strong",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "ốm",
+      "english": "sick",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "quan trọng",
+      "english": "important",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "vô ích",
+      "english": "useless",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "cần thiết",
+      "english": "necessary",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "nguy hiểm",
+      "english": "dangerous",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "an toàn",
+      "english": "safe",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "thú vị",
+      "english": "interesting",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "nhàm chán",
+      "english": "boring",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "vui",
+      "english": "fun / joyful",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "nghiêm túc",
+      "english": "serious",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "thông minh",
+      "english": "smart / intelligent",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "ngu ngốc",
+      "english": "stupid",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "chăm chỉ",
+      "english": "hardworking",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "lười",
+      "english": "lazy",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "giàu tưởng tượng",
+      "english": "imaginative",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "sáng tạo",
+      "english": "creative",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "truyền thống",
+      "english": "traditional",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "hiện đại",
+      "english": "modern",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "thực tế",
+      "english": "practical / realistic",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "cơm",
+      "english": "rice / meal",
+      "category": "food"
+    },
+    {
+      "vietnamese": "phở",
+      "english": "Vietnamese noodle soup",
+      "category": "food"
+    },
+    {
+      "vietnamese": "bún",
+      "english": "rice vermicelli",
+      "category": "food"
+    },
+    {
+      "vietnamese": "mì",
+      "english": "noodles",
+      "category": "food"
+    },
+    {
+      "vietnamese": "bánh mì",
+      "english": "baguette / sandwich",
+      "category": "food"
+    },
+    {
+      "vietnamese": "bánh bao",
+      "english": "steamed bun",
+      "category": "food"
+    },
+    {
+      "vietnamese": "bánh chưng",
+      "english": "sticky rice cake (square)",
+      "category": "food"
+    },
+    {
+      "vietnamese": "bánh tét",
+      "english": "sticky rice cake (cylindrical)",
+      "category": "food"
+    },
+    {
+      "vietnamese": "trứng",
+      "english": "egg",
+      "category": "food"
+    },
+    {
+      "vietnamese": "thịt",
+      "english": "meat",
+      "category": "food"
+    },
+    {
+      "vietnamese": "thịt gà",
+      "english": "chicken",
+      "category": "food"
+    },
+    {
+      "vietnamese": "thịt bò",
+      "english": "beef",
+      "category": "food"
+    },
+    {
+      "vietnamese": "thịt heo / lợn",
+      "english": "pork",
+      "category": "food"
+    },
+    {
+      "vietnamese": "cá",
+      "english": "fish",
+      "category": "food"
+    },
+    {
+      "vietnamese": "tôm",
+      "english": "shrimp",
+      "category": "food"
+    },
+    {
+      "vietnamese": "cua",
+      "english": "crab",
+      "category": "food"
+    },
+    {
+      "vietnamese": "súp / canh",
+      "english": "soup",
+      "category": "food"
+    },
+    {
+      "vietnamese": "rau",
+      "english": "vegetables",
+      "category": "food"
+    },
+    {
+      "vietnamese": "rau muống",
+      "english": "water spinach",
+      "category": "food"
+    },
+    {
+      "vietnamese": "cải bó xôi",
+      "english": "spinach",
+      "category": "food"
+    },
+    {
+      "vietnamese": "cà rốt",
+      "english": "carrot",
+      "category": "food"
+    },
+    {
+      "vietnamese": "khoai tây",
+      "english": "potato",
+      "category": "food"
+    },
+    {
+      "vietnamese": "khoai lang",
+      "english": "sweet potato",
+      "category": "food"
+    },
+    {
+      "vietnamese": "bắp / ngô",
+      "english": "corn",
+      "category": "food"
+    },
+    {
+      "vietnamese": "trái cây",
+      "english": "fruit",
+      "category": "food"
+    },
+    {
+      "vietnamese": "táo",
+      "english": "apple",
+      "category": "food"
+    },
+    {
+      "vietnamese": "chuối",
+      "english": "banana",
+      "category": "food"
+    },
+    {
+      "vietnamese": "cam",
+      "english": "orange",
+      "category": "food"
+    },
+    {
+      "vietnamese": "dưa hấu",
+      "english": "watermelon",
+      "category": "food"
+    },
+    {
+      "vietnamese": "nho",
+      "english": "grapes",
+      "category": "food"
+    },
+    {
+      "vietnamese": "dứa / thơm",
+      "english": "pineapple",
+      "category": "food"
+    },
+    {
+      "vietnamese": "mận",
+      "english": "plum",
+      "category": "food"
+    },
+    {
+      "vietnamese": "dừa",
+      "english": "coconut",
+      "category": "food"
+    },
+    {
+      "vietnamese": "rau câu",
+      "english": "jelly",
+      "category": "food"
+    },
+    {
+      "vietnamese": "kẹo",
+      "english": "candy",
+      "category": "food"
+    },
+    {
+      "vietnamese": "bánh ngọt",
+      "english": "cake / pastry",
+      "category": "food"
+    },
+    {
+      "vietnamese": "cháo",
+      "english": "rice porridge / congee",
+      "category": "food"
+    },
+    {
+      "vietnamese": "bánh xèo",
+      "english": "Vietnamese savory pancake",
+      "category": "food"
+    },
+    {
+      "vietnamese": "gỏi cuốn",
+      "english": "spring roll",
+      "category": "food"
+    },
+    {
+      "vietnamese": "nem rán / chả giò",
+      "english": "fried spring roll",
+      "category": "food"
+    },
+    {
+      "vietnamese": "nước",
+      "english": "water",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "trà",
+      "english": "tea",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "cà phê",
+      "english": "coffee",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "nước ngọt",
+      "english": "soft drink / soda",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "nước ép",
+      "english": "juice",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "bia",
+      "english": "beer",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "rượu",
+      "english": "alcohol / wine / liquor",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "sinh tố",
+      "english": "smoothie / shake",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "sữa",
+      "english": "milk",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "trà sữa",
+      "english": "milk tea",
+      "category": "drink"
+    },
+    {
+      "vietnamese": "không",
+      "english": "zero",
+      "category": "number"
+    },
+    {
+      "vietnamese": "một",
+      "english": "one",
+      "category": "number"
+    },
+    {
+      "vietnamese": "hai",
+      "english": "two",
+      "category": "number"
+    },
+    {
+      "vietnamese": "ba",
+      "english": "three",
+      "category": "number"
+    },
+    {
+      "vietnamese": "bốn",
+      "english": "four",
+      "category": "number"
+    },
+    {
+      "vietnamese": "năm",
+      "english": "five",
+      "category": "number"
+    },
+    {
+      "vietnamese": "sáu",
+      "english": "six",
+      "category": "number"
+    },
+    {
+      "vietnamese": "bảy",
+      "english": "seven",
+      "category": "number"
+    },
+    {
+      "vietnamese": "tám",
+      "english": "eight",
+      "category": "number"
+    },
+    {
+      "vietnamese": "chín",
+      "english": "nine",
+      "category": "number"
+    },
+    {
+      "vietnamese": "mười",
+      "english": "ten",
+      "category": "number"
+    }
+  ]
+}

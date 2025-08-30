@@ -1,0 +1,91 @@
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0px;
+  background-color: #ededed;
+}
+
+.header {
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  background-color: white;
+}
+
+.container {
+  margin-left: 800px;
+  margin-right: 800px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-style: solid;
+  border-radius: 10px;
+  border-width: 2px;
+  border-color: #ededed;
+  background-color: white;
+}
+.container-header {
+  margin: 0px;
+}
+.container-body {
+  margin-top: 20px;
+}
+.container-footer {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+}
+.container-title {
+  margin: 0px;
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: bold;
+}
+.container-subtitle {
+  margin: 0px;
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: bold;
+}
+.container-text {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container-button {
+  border-style: solid;
+  border-radius: 25px;
+  border-width: 3px;
+  border-color: #ddd;
+  background-color: #d3d3d3;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  font-optical-sizing: auto;
+  font-style: bold;
+}
+.container-button:hover {
+  cursor: pointer;
+  background-color: #acacac;
+}
+
+.grid-container-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Creates 3 equal columns */
+}
+
+.hidden {
+  display: none;
+}/*# sourceMappingURL=styles.css.map */

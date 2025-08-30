@@ -1,0 +1,2504 @@
+{
+  "vocabulary": [
+    {
+      "vietnamese": "tôi",
+      "english": "I / me",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "bạn",
+      "english": "you (informal)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "anh",
+      "english": "older brother / you (male, slightly older)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "chị",
+      "english": "older sister / you (female, slightly older)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "em",
+      "english": "younger person / sibling",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "ông",
+      "english": "grandfather / you (male, older)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "bà",
+      "english": "grandmother / you (female, older)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "chúng tôi",
+      "english": "we (excluding listener)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "chúng ta",
+      "english": "we (including listener)",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "họ",
+      "english": "they",
+      "category": "pronoun"
+    },
+    {
+      "vietnamese": "từ0",
+      "english": "word0",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ1",
+      "english": "word1",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ2",
+      "english": "word2",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ3",
+      "english": "word3",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ4",
+      "english": "word4",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ5",
+      "english": "word5",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ6",
+      "english": "word6",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ7",
+      "english": "word7",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ8",
+      "english": "word8",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ9",
+      "english": "word9",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ10",
+      "english": "word10",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ11",
+      "english": "word11",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ12",
+      "english": "word12",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ13",
+      "english": "word13",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ14",
+      "english": "word14",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ15",
+      "english": "word15",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ16",
+      "english": "word16",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ17",
+      "english": "word17",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ18",
+      "english": "word18",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ19",
+      "english": "word19",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ20",
+      "english": "word20",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ21",
+      "english": "word21",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ22",
+      "english": "word22",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ23",
+      "english": "word23",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ24",
+      "english": "word24",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ25",
+      "english": "word25",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ26",
+      "english": "word26",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ27",
+      "english": "word27",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ28",
+      "english": "word28",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ29",
+      "english": "word29",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ30",
+      "english": "word30",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ31",
+      "english": "word31",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ32",
+      "english": "word32",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ33",
+      "english": "word33",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ34",
+      "english": "word34",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ35",
+      "english": "word35",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ36",
+      "english": "word36",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ37",
+      "english": "word37",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ38",
+      "english": "word38",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ39",
+      "english": "word39",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ40",
+      "english": "word40",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ41",
+      "english": "word41",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ42",
+      "english": "word42",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ43",
+      "english": "word43",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ44",
+      "english": "word44",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ45",
+      "english": "word45",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ46",
+      "english": "word46",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ47",
+      "english": "word47",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ48",
+      "english": "word48",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ49",
+      "english": "word49",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ50",
+      "english": "word50",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ51",
+      "english": "word51",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ52",
+      "english": "word52",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ53",
+      "english": "word53",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ54",
+      "english": "word54",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ55",
+      "english": "word55",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ56",
+      "english": "word56",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ57",
+      "english": "word57",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ58",
+      "english": "word58",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ59",
+      "english": "word59",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ60",
+      "english": "word60",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ61",
+      "english": "word61",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ62",
+      "english": "word62",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ63",
+      "english": "word63",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ64",
+      "english": "word64",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ65",
+      "english": "word65",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ66",
+      "english": "word66",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ67",
+      "english": "word67",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ68",
+      "english": "word68",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ69",
+      "english": "word69",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ70",
+      "english": "word70",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ71",
+      "english": "word71",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ72",
+      "english": "word72",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ73",
+      "english": "word73",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ74",
+      "english": "word74",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ75",
+      "english": "word75",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ76",
+      "english": "word76",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ77",
+      "english": "word77",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ78",
+      "english": "word78",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ79",
+      "english": "word79",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ80",
+      "english": "word80",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ81",
+      "english": "word81",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ82",
+      "english": "word82",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ83",
+      "english": "word83",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ84",
+      "english": "word84",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ85",
+      "english": "word85",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ86",
+      "english": "word86",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ87",
+      "english": "word87",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ88",
+      "english": "word88",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ89",
+      "english": "word89",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ90",
+      "english": "word90",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ91",
+      "english": "word91",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ92",
+      "english": "word92",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ93",
+      "english": "word93",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ94",
+      "english": "word94",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ95",
+      "english": "word95",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ96",
+      "english": "word96",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ97",
+      "english": "word97",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ98",
+      "english": "word98",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ99",
+      "english": "word99",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ100",
+      "english": "word100",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ101",
+      "english": "word101",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ102",
+      "english": "word102",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ103",
+      "english": "word103",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ104",
+      "english": "word104",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ105",
+      "english": "word105",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ106",
+      "english": "word106",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ107",
+      "english": "word107",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ108",
+      "english": "word108",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ109",
+      "english": "word109",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ110",
+      "english": "word110",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ111",
+      "english": "word111",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ112",
+      "english": "word112",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ113",
+      "english": "word113",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ114",
+      "english": "word114",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ115",
+      "english": "word115",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ116",
+      "english": "word116",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ117",
+      "english": "word117",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ118",
+      "english": "word118",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ119",
+      "english": "word119",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ120",
+      "english": "word120",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ121",
+      "english": "word121",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ122",
+      "english": "word122",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ123",
+      "english": "word123",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ124",
+      "english": "word124",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ125",
+      "english": "word125",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ126",
+      "english": "word126",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ127",
+      "english": "word127",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ128",
+      "english": "word128",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ129",
+      "english": "word129",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ130",
+      "english": "word130",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ131",
+      "english": "word131",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ132",
+      "english": "word132",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ133",
+      "english": "word133",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ134",
+      "english": "word134",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ135",
+      "english": "word135",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ136",
+      "english": "word136",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ137",
+      "english": "word137",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ138",
+      "english": "word138",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ139",
+      "english": "word139",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ140",
+      "english": "word140",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ141",
+      "english": "word141",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ142",
+      "english": "word142",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ143",
+      "english": "word143",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ144",
+      "english": "word144",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ145",
+      "english": "word145",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ146",
+      "english": "word146",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ147",
+      "english": "word147",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ148",
+      "english": "word148",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ149",
+      "english": "word149",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ150",
+      "english": "word150",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ151",
+      "english": "word151",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ152",
+      "english": "word152",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ153",
+      "english": "word153",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ154",
+      "english": "word154",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ155",
+      "english": "word155",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ156",
+      "english": "word156",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ157",
+      "english": "word157",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ158",
+      "english": "word158",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ159",
+      "english": "word159",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ160",
+      "english": "word160",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ161",
+      "english": "word161",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ162",
+      "english": "word162",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ163",
+      "english": "word163",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ164",
+      "english": "word164",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ165",
+      "english": "word165",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ166",
+      "english": "word166",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ167",
+      "english": "word167",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ168",
+      "english": "word168",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ169",
+      "english": "word169",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ170",
+      "english": "word170",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ171",
+      "english": "word171",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ172",
+      "english": "word172",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ173",
+      "english": "word173",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ174",
+      "english": "word174",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ175",
+      "english": "word175",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ176",
+      "english": "word176",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ177",
+      "english": "word177",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ178",
+      "english": "word178",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ179",
+      "english": "word179",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ180",
+      "english": "word180",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ181",
+      "english": "word181",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ182",
+      "english": "word182",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ183",
+      "english": "word183",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ184",
+      "english": "word184",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ185",
+      "english": "word185",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ186",
+      "english": "word186",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ187",
+      "english": "word187",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ188",
+      "english": "word188",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ189",
+      "english": "word189",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ190",
+      "english": "word190",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ191",
+      "english": "word191",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ192",
+      "english": "word192",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ193",
+      "english": "word193",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ194",
+      "english": "word194",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ195",
+      "english": "word195",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ196",
+      "english": "word196",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ197",
+      "english": "word197",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ198",
+      "english": "word198",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ199",
+      "english": "word199",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ200",
+      "english": "word200",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ201",
+      "english": "word201",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ202",
+      "english": "word202",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ203",
+      "english": "word203",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ204",
+      "english": "word204",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ205",
+      "english": "word205",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ206",
+      "english": "word206",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ207",
+      "english": "word207",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ208",
+      "english": "word208",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ209",
+      "english": "word209",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ210",
+      "english": "word210",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ211",
+      "english": "word211",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ212",
+      "english": "word212",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ213",
+      "english": "word213",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ214",
+      "english": "word214",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ215",
+      "english": "word215",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ216",
+      "english": "word216",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ217",
+      "english": "word217",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ218",
+      "english": "word218",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ219",
+      "english": "word219",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ220",
+      "english": "word220",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ221",
+      "english": "word221",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ222",
+      "english": "word222",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ223",
+      "english": "word223",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ224",
+      "english": "word224",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ225",
+      "english": "word225",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ226",
+      "english": "word226",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ227",
+      "english": "word227",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ228",
+      "english": "word228",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ229",
+      "english": "word229",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ230",
+      "english": "word230",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ231",
+      "english": "word231",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ232",
+      "english": "word232",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ233",
+      "english": "word233",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ234",
+      "english": "word234",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ235",
+      "english": "word235",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ236",
+      "english": "word236",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ237",
+      "english": "word237",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ238",
+      "english": "word238",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ239",
+      "english": "word239",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ240",
+      "english": "word240",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ241",
+      "english": "word241",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ242",
+      "english": "word242",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ243",
+      "english": "word243",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ244",
+      "english": "word244",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ245",
+      "english": "word245",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ246",
+      "english": "word246",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ247",
+      "english": "word247",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ248",
+      "english": "word248",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ249",
+      "english": "word249",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ250",
+      "english": "word250",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ251",
+      "english": "word251",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ252",
+      "english": "word252",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ253",
+      "english": "word253",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ254",
+      "english": "word254",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ255",
+      "english": "word255",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ256",
+      "english": "word256",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ257",
+      "english": "word257",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ258",
+      "english": "word258",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ259",
+      "english": "word259",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ260",
+      "english": "word260",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ261",
+      "english": "word261",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ262",
+      "english": "word262",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ263",
+      "english": "word263",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ264",
+      "english": "word264",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ265",
+      "english": "word265",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ266",
+      "english": "word266",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ267",
+      "english": "word267",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ268",
+      "english": "word268",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ269",
+      "english": "word269",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ270",
+      "english": "word270",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ271",
+      "english": "word271",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ272",
+      "english": "word272",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ273",
+      "english": "word273",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ274",
+      "english": "word274",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ275",
+      "english": "word275",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ276",
+      "english": "word276",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ277",
+      "english": "word277",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ278",
+      "english": "word278",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ279",
+      "english": "word279",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ280",
+      "english": "word280",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ281",
+      "english": "word281",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ282",
+      "english": "word282",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ283",
+      "english": "word283",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ284",
+      "english": "word284",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ285",
+      "english": "word285",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ286",
+      "english": "word286",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ287",
+      "english": "word287",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ288",
+      "english": "word288",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ289",
+      "english": "word289",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ290",
+      "english": "word290",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ291",
+      "english": "word291",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ292",
+      "english": "word292",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ293",
+      "english": "word293",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ294",
+      "english": "word294",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ295",
+      "english": "word295",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ296",
+      "english": "word296",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ297",
+      "english": "word297",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ298",
+      "english": "word298",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ299",
+      "english": "word299",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ300",
+      "english": "word300",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ301",
+      "english": "word301",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ302",
+      "english": "word302",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ303",
+      "english": "word303",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ304",
+      "english": "word304",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ305",
+      "english": "word305",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ306",
+      "english": "word306",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ307",
+      "english": "word307",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ308",
+      "english": "word308",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ309",
+      "english": "word309",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ310",
+      "english": "word310",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ311",
+      "english": "word311",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ312",
+      "english": "word312",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ313",
+      "english": "word313",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ314",
+      "english": "word314",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ315",
+      "english": "word315",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ316",
+      "english": "word316",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ317",
+      "english": "word317",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ318",
+      "english": "word318",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ319",
+      "english": "word319",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ320",
+      "english": "word320",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ321",
+      "english": "word321",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ322",
+      "english": "word322",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ323",
+      "english": "word323",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ324",
+      "english": "word324",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ325",
+      "english": "word325",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ326",
+      "english": "word326",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ327",
+      "english": "word327",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ328",
+      "english": "word328",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ329",
+      "english": "word329",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ330",
+      "english": "word330",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ331",
+      "english": "word331",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ332",
+      "english": "word332",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ333",
+      "english": "word333",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ334",
+      "english": "word334",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ335",
+      "english": "word335",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ336",
+      "english": "word336",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ337",
+      "english": "word337",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ338",
+      "english": "word338",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ339",
+      "english": "word339",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ340",
+      "english": "word340",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ341",
+      "english": "word341",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ342",
+      "english": "word342",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ343",
+      "english": "word343",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ344",
+      "english": "word344",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ345",
+      "english": "word345",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ346",
+      "english": "word346",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ347",
+      "english": "word347",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ348",
+      "english": "word348",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ349",
+      "english": "word349",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ350",
+      "english": "word350",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ351",
+      "english": "word351",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ352",
+      "english": "word352",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ353",
+      "english": "word353",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ354",
+      "english": "word354",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ355",
+      "english": "word355",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ356",
+      "english": "word356",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ357",
+      "english": "word357",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ358",
+      "english": "word358",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ359",
+      "english": "word359",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ360",
+      "english": "word360",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ361",
+      "english": "word361",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ362",
+      "english": "word362",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ363",
+      "english": "word363",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ364",
+      "english": "word364",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ365",
+      "english": "word365",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ366",
+      "english": "word366",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ367",
+      "english": "word367",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ368",
+      "english": "word368",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ369",
+      "english": "word369",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ370",
+      "english": "word370",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ371",
+      "english": "word371",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ372",
+      "english": "word372",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ373",
+      "english": "word373",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ374",
+      "english": "word374",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ375",
+      "english": "word375",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ376",
+      "english": "word376",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ377",
+      "english": "word377",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ378",
+      "english": "word378",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ379",
+      "english": "word379",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ380",
+      "english": "word380",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ381",
+      "english": "word381",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ382",
+      "english": "word382",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ383",
+      "english": "word383",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ384",
+      "english": "word384",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ385",
+      "english": "word385",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ386",
+      "english": "word386",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ387",
+      "english": "word387",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ388",
+      "english": "word388",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ389",
+      "english": "word389",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ390",
+      "english": "word390",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ391",
+      "english": "word391",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ392",
+      "english": "word392",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ393",
+      "english": "word393",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ394",
+      "english": "word394",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ395",
+      "english": "word395",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ396",
+      "english": "word396",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ397",
+      "english": "word397",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ398",
+      "english": "word398",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ399",
+      "english": "word399",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ400",
+      "english": "word400",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ401",
+      "english": "word401",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ402",
+      "english": "word402",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ403",
+      "english": "word403",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ404",
+      "english": "word404",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ405",
+      "english": "word405",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ406",
+      "english": "word406",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ407",
+      "english": "word407",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ408",
+      "english": "word408",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ409",
+      "english": "word409",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ410",
+      "english": "word410",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ411",
+      "english": "word411",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ412",
+      "english": "word412",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ413",
+      "english": "word413",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ414",
+      "english": "word414",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ415",
+      "english": "word415",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ416",
+      "english": "word416",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ417",
+      "english": "word417",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ418",
+      "english": "word418",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ419",
+      "english": "word419",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ420",
+      "english": "word420",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ421",
+      "english": "word421",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ422",
+      "english": "word422",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ423",
+      "english": "word423",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ424",
+      "english": "word424",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ425",
+      "english": "word425",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ426",
+      "english": "word426",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ427",
+      "english": "word427",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ428",
+      "english": "word428",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ429",
+      "english": "word429",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ430",
+      "english": "word430",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ431",
+      "english": "word431",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ432",
+      "english": "word432",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ433",
+      "english": "word433",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ434",
+      "english": "word434",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ435",
+      "english": "word435",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ436",
+      "english": "word436",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ437",
+      "english": "word437",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ438",
+      "english": "word438",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ439",
+      "english": "word439",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ440",
+      "english": "word440",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ441",
+      "english": "word441",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ442",
+      "english": "word442",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ443",
+      "english": "word443",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ444",
+      "english": "word444",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ445",
+      "english": "word445",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ446",
+      "english": "word446",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ447",
+      "english": "word447",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ448",
+      "english": "word448",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ449",
+      "english": "word449",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ450",
+      "english": "word450",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ451",
+      "english": "word451",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ452",
+      "english": "word452",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ453",
+      "english": "word453",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ454",
+      "english": "word454",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ455",
+      "english": "word455",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ456",
+      "english": "word456",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ457",
+      "english": "word457",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ458",
+      "english": "word458",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ459",
+      "english": "word459",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ460",
+      "english": "word460",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ461",
+      "english": "word461",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ462",
+      "english": "word462",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ463",
+      "english": "word463",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ464",
+      "english": "word464",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ465",
+      "english": "word465",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ466",
+      "english": "word466",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ467",
+      "english": "word467",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ468",
+      "english": "word468",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ469",
+      "english": "word469",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ470",
+      "english": "word470",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ471",
+      "english": "word471",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ472",
+      "english": "word472",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ473",
+      "english": "word473",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ474",
+      "english": "word474",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ475",
+      "english": "word475",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ476",
+      "english": "word476",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ477",
+      "english": "word477",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ478",
+      "english": "word478",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ479",
+      "english": "word479",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ480",
+      "english": "word480",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ481",
+      "english": "word481",
+      "category": "color"
+    },
+    {
+      "vietnamese": "từ482",
+      "english": "word482",
+      "category": "animal"
+    },
+    {
+      "vietnamese": "từ483",
+      "english": "word483",
+      "category": "place"
+    },
+    {
+      "vietnamese": "từ484",
+      "english": "word484",
+      "category": "number"
+    },
+    {
+      "vietnamese": "từ485",
+      "english": "word485",
+      "category": "adjective"
+    },
+    {
+      "vietnamese": "từ486",
+      "english": "word486",
+      "category": "thing"
+    },
+    {
+      "vietnamese": "từ487",
+      "english": "word487",
+      "category": "food"
+    },
+    {
+      "vietnamese": "từ488",
+      "english": "word488",
+      "category": "verb"
+    },
+    {
+      "vietnamese": "từ489",
+      "english": "word489",
+      "category": "color"
+    }
+  ]
+}
